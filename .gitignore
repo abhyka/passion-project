@@ -1,0 +1,16 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+
+# TouchDesigner (if used): autosaves, backups, crash dumps
+Backup/
+CrashAutoSave*
+*.dmp
+
+# Python
+__pycache__/
+.venv/
+
+# Local secrets
+.env
