@@ -1,24 +1,35 @@
-# Seen Twice — Passion Project
+# Seen Twice — Installation
 
-An installation and its dev-log website, kept in one repository.
+The installation for the Seen Twice passion project. The dev-log website lives
+in its own repository:
+[passion-project-website](https://github.com/abhyka/passion-project-website)
+([live site](https://abhyka.github.io/passion-project-website/)).
 
-| Folder | What's in it |
-| --- | --- |
-| [`installation/`](installation/) | The installation itself: code, patches and media it runs on |
-| [`website/`](website/) | The dev-log site (Astro), deployed to GitHub Pages |
-| [`docs/`](docs/) | Pitch, research, sketches and other process material |
+## Stack
 
-## Website
+To be decided. Once chosen, document here the software, hardware and versions
+the piece runs on.
 
-```bash
-cd website
-npm install
-npm run dev        # http://localhost:4321/passion-project/
+## Layout
+
+```
+├── src/      # code and text files: scripts, shaders, externalised modules
+├── assets/   # media the piece uses (track with Git LFS)
+└── docs/     # pitch, research, sketches and other process material
 ```
 
-Pushing changes under `website/` to `main` deploys the site to
-https://abhyka.github.io/passion-project/ via
-[`.github/workflows/deploy-website.yml`](.github/workflows/deploy-website.yml).
+## Setup
+
+How to install and run the piece on a fresh machine. To be written.
+
+## On site
+
+Physical setup, wiring, calibration, start and stop steps. To be written.
+
+## Releases
+
+Versions are tagged `vMAJOR.MINOR.PATCH` (e.g. `v0.1.0` for the first working
+prototype), each with a GitHub Release describing what changed.
 
 ## Large files
 
